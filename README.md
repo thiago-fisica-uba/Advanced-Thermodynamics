@@ -48,8 +48,6 @@ jupyter notebook
 4. A. Peres, *Quantum Theory: Concepts and Methods*, Kluwer, 1993.
 5. P. Strasberg, *Quantum Stochastic Thermodynamics*, Oxford University Press, 2022.
 
-Further references are listed at the end of the notebooks that use them.
-
 ## Authorship
 
 Author: Corte, Thiago. The exercise statements are course material, restated in English.
